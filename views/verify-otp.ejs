@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Verify OTP</title></head>
+<body>
+  <h2>Enter OTP sent to <%= email %></h2>
+  <% if (error) { %><p style="color:red"><%= error %></p><% } %>
+  <form method="POST" action="/verify-otp">
+    <input type="text" name="otp" placeholder="Enter 6-digit OTP" maxlength="6" required />
+    <button type="submit">Verify</button>
+  </form>
+  <a href="/login">Resend OTP</a>
+</body>
+</html>

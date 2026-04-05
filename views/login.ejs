@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Login</title></head>
+<body>
+  <h2>Login with Email OTP</h2>
+  <% if (error) { %><p style="color:red"><%= error %></p><% } %>
+  <form method="POST" action="/login">
+    <input type="email" name="email" placeholder="Enter your email" required />
+    <button type="submit">Send OTP</button>
+  </form>
+</body>
+</html>
